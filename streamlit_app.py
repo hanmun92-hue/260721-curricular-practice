@@ -7,9 +7,6 @@ with st.sidebar:
     st.write("이 페이지는 교과 융합 수업 아이디어를 모아둔 안내소입니다.")
     st.write("궁금한 점은 연구부(내선 000)로 문의해주세요.")
 
-# ── 본문 상단 배너 로고 ──
-st.image("Image/학교로고캡처.png", use_container_width=True)
-
 # 페이지 제목
 st.title("🌱 교과 융합 수업 안내소")
 
